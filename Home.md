@@ -1,1 +1,1 @@
-Welcome to the vanguard-builder wiki!
+List of house rules
