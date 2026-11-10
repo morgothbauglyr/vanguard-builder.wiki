@@ -1,3 +1,4 @@
+Page 24:
 **Replace Vertical Movement with:**
 Moving up and down stairs has no penalty.
 Models can Climb up or down surfaces unless they have been declared impassable terrain, converting the height of the surface being scaled into inches for movement purposes. Ladders, ropes and other climbing aids count as Open Terrain, otherwise the climbed surface counts as Difficult Terrain.
