@@ -14,4 +14,5 @@ Models dropping from a position further than their Height plus one are Falling a
 Height between the model’s Height plus one and the distance to the ground, rounding down.
 
 **Replace Jumping with:**
+
 As part of a run action a model can Jump horizontal distances equal to or less than its unmodified Sp value in inches but must make a test against its Sp value to do so and have sufficient movement to land and be placed on the destination. Roll a D8 and add the model’s Sp value. If the result is 9 or more, the model successfully jumps the gap and may continue moving on the other side. Otherwise, the model Falls into the gap and may take damage as a result (see Falling above). The falling model is placed in the level it lands, directly below the point the jump was attempted from. Note that for this test, a roll of 1 is always a failure and 8 is always a success.
