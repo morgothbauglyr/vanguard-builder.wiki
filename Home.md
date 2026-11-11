@@ -1,1 +1,1 @@
-List of house rules
+Homebrew additions are marked with * in the list builder
