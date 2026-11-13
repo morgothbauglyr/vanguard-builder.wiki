@@ -11,5 +11,6 @@ Obstacles up to half the height of the model cam be moved over freely. Obstacles
 Obstacles will often provide cover for targets behind them as they can cause LOS (see page 25) to be Partially Blocked. Models cannot stand on top of terrain designated as a linear obstacle.
 
 **Difficult Terrain: Replace first paragraph with:**
+
 Areas of broken ground, wooded areas, ruins, steep scree slopes and marshy ground are all examples of Difficult Terrain. 
 Models running treat difficult terrain as blocking terrain.
