@@ -1,4 +1,4 @@
-Items have one of 4 rarities:
+## Items have one of 4 rarities:
 
 * Common: May be selected with no limitation. Grunts may only be equipped with common items.
 * Uncommon: Each item may be selected once.
