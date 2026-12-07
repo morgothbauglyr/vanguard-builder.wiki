@@ -4,10 +4,6 @@
 
 Woods, high grass, areas of smoke etc. are examples of Low Visibility Terrain. Area terrain pieces can be declared to be Low Visibility Terrain in addition to being Open, Difficult or Impassable. If LOS to an enemy model traces through more than 3” of Low Visibilty Terrain that is equal or greater than its Height, LOS is Blocked.
 
-## **Add: Area Terrain**
-
-Both Difficult Terrain and Low Visibility Terrain are Area Terrain.
-
 ## **Obstacles: Replace with:**
 
 Obstacles are linear barriers that may lie in a model’s path as it moves. Examples are walls, hedges and fences. 
